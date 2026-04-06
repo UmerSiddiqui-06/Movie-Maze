@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Movie Maze</string>
+    <string name="movie_poster" />
+    <string name="add_to_watchlist">Watch Movie</string>
+    <string name="add_icon">Add icon</string>
+    <string name="movie_maze">Movie Maze</string>
+</resources>

@@ -1,0 +1,4 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="50dp" /> <!-- Adjust the radius to make it a circle -->
+    <solid android:color="@android:color/white" />
+</shape>

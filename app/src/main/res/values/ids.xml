@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="searchView" type="id" />
+    <item name="progressBar" type="id" />
+    <item name="recycler_now_playing" type="id" />
+    <item name="recycler_popular" type="id" />
+    <item name="recycler_top_rated" type="id" />
+    <item name="recycler_upcoming" type="id" />
+</resources>
